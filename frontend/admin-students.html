@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Students | InternFinder</title>
+    <link rel="stylesheet" href="/admin-students.css">
+</head>
+<body>
+
+    <aside class="sidebar">
+        <h2>InternFinder</h2>
+        <p class="menu-label">MAIN MENU</p>
+
+        <a href="/admin-dashboard">Dashboard</a>
+        <a href="/admin-students" class="active">Manage Students</a>
+        <a href="/admin-internships">Manage Internships</a>
+        <a href="/admin-applications">Applications</a>
+
+        <button onclick="adminLogout()">Logout</button>
+    </aside>
+
+    <main class="main-content">
+        <header>
+            <div>
+                <h1>Manage Students</h1>
+                <p>View all students registered on InternFinder.</p>
+            </div>
+            <a href="/admin-dashboard" class="back-link">← Dashboard</a>
+        </header>
+
+        <section class="content-card">
+            <div class="table-heading">
+                <h2>Registered Students</h2>
+                <span id="student-count">Loading...</span>
+            </div>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Student Name</th>
+                            <th>Email</th>
+                            <th>College</th>
+                            <th>Skills</th>
+                        </tr>
+                    </thead>
+                    <tbody id="students-table">
+                        <tr>
+                            <td colspan="5">Loading students...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <script src="/admin-students.js"></script>
+</body>
+</html>

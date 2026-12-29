@@ -1,0 +1,207 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Dashboard - InternFinder</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body>
+
+    <div class="student-dashboard">
+
+        <!-- HEADER -->
+        <header class="student-header">
+            <div class="student-brand">
+                <span class="brand-logo">IF</span>
+                <span>InternFinder</span>
+            </div>
+
+            <button id="logoutButton" class="logout-button">
+                Logout
+            </button>
+        </header>
+
+        <!-- WELCOME SECTION -->
+        <section class="student-welcome">
+            <div>
+                <span class="welcome-label">STUDENT PORTAL</span>
+                <h1 id="welcome">Welcome!</h1>
+                <p>Find internships and build your professional career.</p>
+            </div>
+            <div class="welcome-icon">🎓</div>
+        </section>
+
+        <!-- APPLICATION STATISTICS -->
+        <section class="student-section">
+
+            <div class="section-title">
+                <h2>My Application Overview</h2>
+                <p>Track the progress of your internship applications.</p>
+            </div>
+
+            <div class="student-stats">
+
+                <div class="student-stat-card">
+                    <div class="stat-symbol total-symbol">▤</div>
+                    <p>Total Applications</p>
+                    <h2 id="studentTotalApplications">0</h2>
+                </div>
+
+                <div class="student-stat-card">
+                    <div class="stat-symbol pending-symbol">◷</div>
+                    <p>Pending</p>
+                    <h2 id="studentPendingApplications">0</h2>
+                </div>
+
+                <div class="student-stat-card">
+                    <div class="stat-symbol accepted-symbol">✓</div>
+                    <p>Accepted</p>
+                    <h2 id="studentAcceptedApplications">0</h2>
+                </div>
+
+                <div class="student-stat-card">
+                    <div class="stat-symbol rejected-symbol">✕</div>
+                    <p>Rejected</p>
+                    <h2 id="studentRejectedApplications">0</h2>
+                </div>
+
+            </div>
+
+            <p id="applicationStatsMessage"></p>
+
+        </section>
+        
+        <!-- NOTIFICATIONS -->
+<section class="student-section">
+
+    <div class="section-title">
+        <h2>🔔 Notifications</h2>
+        <p>Stay updated about your internship application decisions.</p>
+    </div>
+
+    <div class="profile-card">
+        <div id="studentNotifications">
+            <p>Loading notifications...</p>
+        </div>
+    </div>
+
+</section>
+
+        <!-- PROFILE -->
+        <section class="student-section">
+
+            <div class="section-title">
+                <h2>My Student Profile</h2>
+                <p>View your personal and academic information.</p>
+            </div>
+
+            <div class="profile-card">
+
+                <div class="profile-details">
+
+                    <div class="profile-item">
+                        <span>Name</span>
+                        <strong id="studentName">Loading...</strong>
+                    </div>
+
+                    <div class="profile-item">
+                        <span>Email</span>
+                        <strong id="studentEmail">Loading...</strong>
+                    </div>
+
+                    <div class="profile-item">
+                        <span>College</span>
+                        <strong id="studentCollege">Loading...</strong>
+                    </div>
+
+                    <div class="profile-item">
+                        <span>Skills</span>
+                        <strong id="studentSkills">Loading...</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- UPDATE SKILLS -->
+        <section class="student-section">
+
+            <div class="section-title">
+                <h2>Update Your Skills</h2>
+                <p>Keep your skills updated to get better internship recommendations.</p>
+            </div>
+
+            <div class="profile-card">
+
+                <form id="skillsForm">
+
+                    <label for="skillsInput">Enter your skills</label>
+
+                    <input
+                        type="text"
+                        id="skillsInput"
+                        placeholder="Python, HTML, CSS, JavaScript"
+                        required
+                    >
+
+                    <button type="submit" class="primary-button">
+                        Save Skills
+                    </button>
+
+                </form>
+
+                <p id="skillsMessage"></p>
+
+            </div>
+
+        </section>
+
+        <!-- QUICK ACTIONS -->
+        <section class="student-section">
+
+            <div class="section-title">
+                <h2>Quick Actions</h2>
+                <p>Continue your internship journey.</p>
+            </div>
+
+            <div class="quick-actions">
+
+                <a href="/internships" class="action-card">
+                    <span>💼</span>
+                    <h3>Explore Internships</h3>
+                    <p>Discover available internship opportunities.</p>
+                    <strong>Explore Now →</strong>
+                </a>
+
+                <a href="/my-applications" class="action-card">
+                    <span>📋</span>
+                    <h3>My Applications</h3>
+                    <p>View your submitted applications and their status.</p>
+                    <strong>View Applications →</strong>
+                </a>
+
+            </div>
+
+        </section>
+
+        <footer class="student-footer">
+            © 2026 InternFinder. All rights reserved.
+        </footer>
+
+        <p id="message"></p>
+
+    </div>
+
+    <script src="dashboard.js"></script>
+
+</body>
+</html>

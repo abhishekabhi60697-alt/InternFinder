@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Internships | InternFinder</title>
+    <link rel="stylesheet" href="/admin-internships.css">
+</head>
+<body>
+
+    <aside class="sidebar">
+        <h2>InternFinder</h2>
+
+        <p class="menu-label">MAIN MENU</p>
+
+        <a href="/admin-dashboard">Dashboard</a>
+        <a href="/admin-students">Manage Students</a>
+        <a href="/admin-internships" class="active">Manage Internships</a>
+        <a href="/admin-applications">Applications</a>
+
+        <button onclick="adminLogout()">Logout</button>
+    </aside>
+
+    <main class="main-content">
+
+        <header>
+            <div>
+                <h1>Manage Internships</h1>
+                <p>Add and manage internship opportunities for students.</p>
+            </div>
+
+            <a href="/admin-dashboard" class="back-link">
+                ← Dashboard
+            </a>
+        </header>
+
+        <section class="content-card">
+
+            <div class="table-heading">
+                <div>
+                    <h2>Internship Opportunities</h2>
+                    <p>Manage all available internships.</p>
+                </div>
+
+                <button class="add-btn" onclick="showAddForm()">
+                    + Add Internship
+                </button>
+            </div>
+
+            <div id="internship-form" class="form-container" style="display: none;">
+
+                <h3 id="form-title">Add New Internship</h3>
+
+                <form id="add-internship-form">
+
+                    <input type="hidden" id="internship-id">
+
+                    <div class="form-grid">
+
+                        <div>
+                            <label>Internship Title</label>
+                            <input type="text" id="title" placeholder="e.g. Python Developer Intern" required>
+                        </div>
+
+                        <div>
+                            <label>Company Name</label>
+                            <input type="text" id="company" placeholder="Enter company name" required>
+                        </div>
+
+                        <div>
+                            <label>Location</label>
+                            <input type="text" id="location" placeholder="e.g. Bangalore" required>
+                        </div>
+
+                        <div>
+                            <label>Required Skills</label>
+                            <input type="text" id="skills" placeholder="Python, HTML, CSS" required>
+                        </div>
+
+                        <div>
+                            <label>Stipend</label>
+                            <input type="text" id="stipend" placeholder="e.g. ₹10,000/month" required>
+                        </div>
+
+                        <div>
+                            <label>Duration</label>
+                            <input type="text" id="duration" placeholder="e.g. 3 Months" required>
+                        </div>
+
+                    </div>
+
+                    <div class="description-field">
+                        <label>Description</label>
+                        <textarea id="description" placeholder="Enter internship description" required></textarea>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="submit" class="save-btn">Save Internship</button>
+                        <button type="button" class="cancel-btn" onclick="hideForm()">Cancel</button>
+                    </div>
+
+                </form>
+            </div>
+
+            <div class="table-container">
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Title</th>
+                            <th>Company</th>
+                            <th>Location</th>
+                            <th>Stipend</th>
+                            <th>Duration</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="internships-table">
+                        <tr>
+                            <td colspan="7">Loading internships...</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="/admin-internships.js"></script>
+
+</body>
+</html>

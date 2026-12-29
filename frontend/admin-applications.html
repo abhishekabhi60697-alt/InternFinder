@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Applications - InternFinder</title>
+    <link rel="stylesheet" href="/admin-applications.css">
+</head>
+<body>
+
+    <div class="admin-layout">
+
+        <aside class="sidebar">
+            <h2>InternFinder</h2>
+            <p class="admin-label">ADMIN PANEL</p>
+
+            <nav>
+                <a href="/admin-dashboard">Dashboard</a>
+                <a href="/admin-students">Manage Students</a>
+                <a href="/admin-internships">Manage Internships</a>
+                <a href="/admin-applications" class="active">Manage Applications</a>
+            </nav>
+
+            <button id="logoutBtn">Logout</button>
+        </aside>
+
+        <main class="main-content">
+
+            <header>
+                <h1>Manage Applications</h1>
+                <p>View and manage student internship applications.</p>
+            </header>
+
+            <section class="content-card">
+                <div class="table-heading">
+                    <h2>Student Applications</h2>
+                    <span id="totalApplications">0 Applications</span>
+                </div>
+
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Student</th>
+                                <th>Email</th>
+                                <th>Internship</th>
+                                <th>Company</th>
+                                <th>Applied Date</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="applicationsTable">
+                            <tr>
+                                <td colspan="7">Loading applications...</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <script src="/admin-applications.js"></script>
+</body>
+</html>

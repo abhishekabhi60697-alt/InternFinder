@@ -1,0 +1,390 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    display: flex;
+    min-height: 100vh;
+    background: #f5f7fb;
+    color: #1e293b;
+}
+
+/* Sidebar */
+
+.sidebar {
+    width: 255px;
+    min-height: 100vh;
+    background: #14243d;
+    padding: 28px 18px;
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: white;
+    font-size: 21px;
+    font-weight: 700;
+    margin-bottom: 55px;
+}
+
+.brand-icon {
+    background: #3978ed;
+    padding: 10px;
+    border-radius: 10px;
+    font-size: 16px;
+}
+
+.menu-label {
+    color: #8796ad;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    margin: 0 12px 15px;
+}
+
+.nav-link {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    color: #c0cad9;
+    padding: 14px;
+    margin-bottom: 9px;
+    border-radius: 9px;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.nav-link span {
+    font-size: 19px;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    background: #2e4770;
+    color: white;
+}
+
+.sidebar-bottom {
+    margin-top: auto;
+}
+
+.admin-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border-top: 1px solid #33445e;
+    padding: 20px 5px;
+    color: white;
+}
+
+.avatar {
+    width: 38px;
+    height: 38px;
+    background: #3978ed;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    font-weight: bold;
+}
+
+.admin-info strong,
+.admin-info small {
+    display: block;
+}
+
+.admin-info strong {
+    font-size: 13px;
+}
+
+.admin-info small {
+    color: #a8b5c9;
+    margin-top: 4px;
+    font-size: 11px;
+}
+
+.logout-btn {
+    width: 100%;
+    padding: 12px;
+    background: #263c5b;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.logout-btn:hover {
+    background: #e34d4d;
+}
+
+/* Main content */
+
+.main-content {
+    flex: 1;
+    padding: 35px 40px;
+    min-width: 0;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.topbar h1 {
+    font-size: 27px;
+    font-weight: 700;
+}
+
+.topbar p {
+    color: #8792a5;
+    font-size: 14px;
+    margin-top: 7px;
+}
+
+.admin-badge {
+    background: #e9f1ff;
+    color: #2866c7;
+    padding: 10px 16px;
+    border-radius: 25px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* Welcome banner */
+
+.welcome-banner {
+    background: linear-gradient(110deg, #2456a5, #397de8);
+    border-radius: 15px;
+    padding: 32px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    overflow: hidden;
+    margin-bottom: 38px;
+}
+
+.welcome-tag {
+    font-size: 11px;
+    letter-spacing: 2px;
+    opacity: 0.8;
+}
+
+.welcome-banner h2 {
+    font-size: 25px;
+    margin: 12px 0;
+}
+
+.welcome-banner p {
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+.welcome-symbol {
+    font-size: 65px;
+    font-weight: 800;
+    color: rgba(255,255,255,0.2);
+    border: 5px solid rgba(255,255,255,0.2);
+    border-radius: 20px;
+    padding: 12px;
+}
+
+/* Management cards */
+
+.section-heading {
+    margin-bottom: 22px;
+}
+
+.section-heading h2 {
+    font-size: 20px;
+}
+
+.section-heading p {
+    color: #8993a4;
+    font-size: 13px;
+    margin-top: 6px;
+}
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.dashboard-card {
+    background: white;
+    padding: 25px;
+    border: 1px solid #e9edf4;
+    border-radius: 13px;
+    transition: 0.25s;
+    box-shadow: 0 4px 15px rgba(30,50,80,0.03);
+}
+
+.dashboard-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(30,50,80,0.08);
+}
+
+.card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+.card-icon {
+    width: 48px;
+    height: 48px;
+    display: grid;
+    place-items: center;
+    border-radius: 12px;
+    font-size: 25px;
+}
+
+.students-icon {
+    color: #3678df;
+    background: #e9f1ff;
+}
+
+.internships-icon {
+    color: #159b80;
+    background: #e4f7f1;
+}
+
+.applications-icon {
+    color: #a06ad5;
+    background: #f3eaff;
+}
+
+.card-number {
+    color: #aab4c4;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.dashboard-card h3 {
+    font-size: 17px;
+    margin-bottom: 11px;
+}
+
+.dashboard-card p {
+    color: #8993a4;
+    font-size: 13px;
+    line-height: 1.7;
+    min-height: 45px;
+    margin-bottom: 20px;
+}
+
+.dashboard-card a {
+    color: #3275db;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.dashboard-card a:hover {
+    color: #174a9d;
+}
+
+.dashboard-card a span {
+    margin-left: 5px;
+}
+
+/* Information panel */
+
+.information-panel {
+    background: white;
+    border: 1px solid #e9edf4;
+    border-radius: 12px;
+    padding: 23px;
+    margin-top: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.information-panel h3 {
+    font-size: 15px;
+    margin-bottom: 7px;
+}
+
+.information-panel p {
+    color: #8993a4;
+    font-size: 13px;
+}
+
+.status-indicator {
+    color: #159b80;
+    background: #e4f7f1;
+    padding: 9px 13px;
+    border-radius: 20px;
+    font-size: 11px;
+    white-space: nowrap;
+}
+
+footer {
+    text-align: center;
+    color: #9ba4b2;
+    font-size: 12px;
+    margin-top: 45px;
+}
+
+/* Responsive design */
+
+@media (max-width: 1000px) {
+    .dashboard-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .main-content {
+        padding: 25px;
+    }
+}
+
+@media (max-width: 700px) {
+    body {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        min-height: auto;
+    }
+
+    .brand {
+        margin-bottom: 25px;
+    }
+
+    .sidebar-bottom {
+        margin-top: 20px;
+    }
+
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .main-content {
+        padding: 20px;
+    }
+
+    .welcome-symbol {
+        display: none;
+    }
+
+    .information-panel {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}

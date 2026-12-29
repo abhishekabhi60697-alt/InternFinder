@@ -1,0 +1,97 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f6fc;
+    color: #333;
+}
+
+header {
+    background: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+header h2 {
+    color: #2563eb;
+}
+
+header a {
+    text-decoration: none;
+    color: #2563eb;
+    font-weight: bold;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.container h1 {
+    color: #1e40af;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.skills-box {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    border-left: 5px solid #2563eb;
+}
+
+.container h2 {
+    margin-bottom: 20px;
+    color: #1e40af;
+}
+
+.internship-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.internship-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+    transition: transform 0.2s;
+}
+
+.internship-card:hover {
+    transform: translateY(-5px);
+}
+
+.internship-card h3 {
+    color: #2563eb;
+    margin-bottom: 15px;
+}
+
+.internship-card p {
+    margin: 12px 0;
+    line-height: 1.5;
+}
+
+.internship-card .match {
+    color: #15803d;
+    background: #dcfce7;
+    padding: 10px;
+    border-radius: 6px;
+    display: inline-block;
+    margin-top: 10px;
+}

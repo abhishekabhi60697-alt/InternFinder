@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Login - InternFinder</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="auth-container">
+
+        <h1>Admin Login</h1>
+
+        <p>Login to manage InternFinder</p>
+
+        <form id="adminLoginForm">
+
+            <input
+                type="text"
+                id="username"
+                placeholder="Enter Admin Username"
+                required
+            >
+
+            <input
+                type="password"
+                id="password"
+                placeholder="Enter Admin Password"
+                required
+            >
+
+            <button type="submit">Login</button>
+
+        </form>
+
+        <p id="message"></p>
+
+        <p>
+            <a href="/">Back to Home</a>
+        </p>
+
+    </div>
+
+    <script src="admin-login.js"></script>
+
+</body>
+</html>
